@@ -20,7 +20,7 @@
     "@happy-dom/global-registrator": "catalog:",
     "@tsconfig/node26": "catalog:",
     "@types/node": "catalog:",
-    "knip": "6.53.0",
+    "knip": "6.54.0",
     "lefthook": "2.3.2",
     "typescript": "catalog:"
   }
