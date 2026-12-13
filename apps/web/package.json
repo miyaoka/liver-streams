@@ -28,7 +28,7 @@
     "vue-router": "5.6.1"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "2.0.1",
+    "@cloudflare/vite-plugin": "2.0.2",
     "@egoist/tailwindcss-icons": "1.9.2",
     "@happy-dom/global-registrator": "catalog:",
     "@iconify-json/eva": "1.2.3",
