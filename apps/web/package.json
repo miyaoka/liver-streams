@@ -25,7 +25,7 @@
     "@vueuse/core": "15.1.0",
     "pinia": "4.1.0",
     "vue": "3.5.48",
-    "vue-router": "5.7.1"
+    "vue-router": "5.7.6"
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "2.2.0",
