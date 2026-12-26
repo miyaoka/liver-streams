@@ -82,14 +82,14 @@ importers:
         specifier: 15.1.0
         version: 15.1.0(vue@3.5.48(@typescript/typescript6@6.0.2))
       pinia:
-        specifier: 4.1.0
-        version: 4.1.0(@typescript/typescript6@6.0.2)(@vue/devtools-api@8.2.1)(vue@3.5.48(@typescript/typescript6@6.0.2))
+        specifier: 4.1.1
+        version: 4.1.1(@typescript/typescript6@6.0.2)(@vue/devtools-api@8.2.1)(vue@3.5.48(@typescript/typescript6@6.0.2))
       vue:
         specifier: 3.5.48
         version: 3.5.48(@typescript/typescript6@6.0.2)
       vue-router:
         specifier: 5.7.6
-        version: 5.7.6(@vue/compiler-sfc@3.5.48)(pinia@4.1.0(@typescript/typescript6@6.0.2)(@vue/devtools-api@8.2.1)(vue@3.5.48(@typescript/typescript6@6.0.2)))(rolldown@1.5.1)(vite@8.4.5(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))(vue@3.5.48(@typescript/typescript6@6.0.2))
+        version: 5.7.6(@vue/compiler-sfc@3.5.48)(pinia@4.1.1(@typescript/typescript6@6.0.2)(@vue/devtools-api@8.2.1)(vue@3.5.48(@typescript/typescript6@6.0.2)))(rolldown@1.5.1)(vite@8.4.5(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))(vue@3.5.48(@typescript/typescript6@6.0.2))
     devDependencies:
       '@cloudflare/vite-plugin':
         specifier: 2.2.0
@@ -2763,8 +2763,8 @@ packages:
     engines: {node: '>=18'}
     hasBin: true
 
-  pinia@4.1.0:
-    resolution: {integrity: sha512-+5/HMuVjYQfKlCD5xQ7zfXn1xUzYFEa7pd0DQK5SaMfZCaFRTHlaH/c02N1FoGOdlzSiwf5EOPgJx//1QDw6gw==}
+  pinia@4.1.1:
+    resolution: {integrity: sha512-ChgJwWN8iY/HDE2RISf+DXwmmjGhi9D6r6H5hcoesQmqoQQO34ufiwUN0kNT6NGM0DlQMlPdVWo+wnbTQG+Z/A==}
     peerDependencies:
       '@vue/devtools-api': ^8.2.1
       typescript: '>=5.6.0'
@@ -5549,7 +5549,7 @@ snapshots:
 
   pidtree@1.0.0: {}
 
-  pinia@4.1.0(@typescript/typescript6@6.0.2)(@vue/devtools-api@8.2.1)(vue@3.5.48(@typescript/typescript6@6.0.2)):
+  pinia@4.1.1(@typescript/typescript6@6.0.2)(@vue/devtools-api@8.2.1)(vue@3.5.48(@typescript/typescript6@6.0.2)):
     dependencies:
       '@vue/devtools-api': 8.2.1
       nostics: 1.4.0
@@ -5963,7 +5963,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  vue-router@5.7.6(@vue/compiler-sfc@3.5.48)(pinia@4.1.0(@typescript/typescript6@6.0.2)(@vue/devtools-api@8.2.1)(vue@3.5.48(@typescript/typescript6@6.0.2)))(rolldown@1.5.1)(vite@8.4.5(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))(vue@3.5.48(@typescript/typescript6@6.0.2)):
+  vue-router@5.7.6(@vue/compiler-sfc@3.5.48)(pinia@4.1.1(@typescript/typescript6@6.0.2)(@vue/devtools-api@8.2.1)(vue@3.5.48(@typescript/typescript6@6.0.2)))(rolldown@1.5.1)(vite@8.4.5(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))(vue@3.5.48(@typescript/typescript6@6.0.2)):
     dependencies:
       '@vue-macros/common': 3.1.4(vue@3.5.48(@typescript/typescript6@6.0.2))
       '@vue/devtools-api': 8.2.1
@@ -5983,7 +5983,7 @@ snapshots:
       vue: 3.5.48(@typescript/typescript6@6.0.2)
     optionalDependencies:
       '@vue/compiler-sfc': 3.5.48
-      pinia: 4.1.0(@typescript/typescript6@6.0.2)(@vue/devtools-api@8.2.1)(vue@3.5.48(@typescript/typescript6@6.0.2))
+      pinia: 4.1.1(@typescript/typescript6@6.0.2)(@vue/devtools-api@8.2.1)(vue@3.5.48(@typescript/typescript6@6.0.2))
       vite: 8.4.5(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)
     transitivePeerDependencies:
       - '@farmfe/core'
