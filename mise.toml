@@ -8,4 +8,4 @@ npm.package_manager = "npm"
 [tools]
 "npm:bun" = { version = "1.5.0", allow_builds = ["bun"] }
 node = "26.15.0"
-pnpm = "12.30.1"
+pnpm = "12.31.0"
